@@ -145,7 +145,7 @@ To deploy your own copy: push this repository to GitHub, then on [share.streamli
 
 ## 👤 Project Information
 
-- **Student:** Sunil Pavan Raja
+- **Student:** Siva krishna konanki
 - **Department:** Artificial Intelligence and Data Science
 - **Degree:** B.Tech — Artificial Intelligence and Data Science
 - **College:** Prathyusha Engineering College
