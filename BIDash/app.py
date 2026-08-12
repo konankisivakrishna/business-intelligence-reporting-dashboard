@@ -244,4 +244,4 @@ elif page == "Regional Performance":
 
 st.markdown("---")
 st.caption("Business Intelligence Reporting Dashboard | Internship Project | iScalePro Pvt. Ltd. | "
-           "Developed by Sunil Pavan Raja")
+           "Developed by Siva krishna konanki")
